@@ -9,6 +9,14 @@ type Project = {
 
 const projects: Project[] = [
   {
+    name: 'Titan',
+    description:
+      'A gym and running app for my own training. Runs an 8-week, 4-day lifting block, logs sets, and pulls in Garmin, Strava and gym check-ins.',
+    link: 'https://github.com/glamboyosa/titan',
+    stack: 'Expo · React Native · SQLite',
+    status: 'WIP',
+  },
+  {
     name: 'katalepsis',
     description:
       'Runs your Playwright tests, or plain-English agent checks, against a preview deployment and keeps the screenshot, video and trace behind each failure.',
