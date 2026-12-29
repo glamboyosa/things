@@ -9,6 +9,14 @@ type Project = {
 
 const projects: Project[] = [
   {
+    name: 'Teeter',
+    description:
+      'Finds the parts of a code change no test protects. It deletes each piece, one at a time, and runs your tests to see if any fail.',
+    link: 'https://teeter.glamboyosa.xyz',
+    stack: 'Go · React · MCP',
+    status: 'Alpha',
+  },
+  {
     name: 'Titan',
     description:
       'A gym and running app for my own training. Runs an 8-week, 4-day lifting block, logs sets, and pulls in Garmin, Strava and gym check-ins.',
